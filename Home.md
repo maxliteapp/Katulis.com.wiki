@@ -1,1 +1,1 @@
-Welcome to the Katulis.com wiki!
+Selamat datang di halaman catatan harian Katulis.com
